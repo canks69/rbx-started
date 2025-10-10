@@ -10,4 +10,3 @@ Networker = "leifstout/networker@0.3.0"
 
 [server-dependencies]
 ProfileService = "firebird702/profileservice@1.1.0"
-KohalAdmin = "kohls-admin = "kohltastrophe/kohls-admin@0.1.8"
