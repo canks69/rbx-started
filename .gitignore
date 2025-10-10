@@ -9,4 +9,4 @@
 /Packages/*
 /ServerPackages/*
 sourcemap.json
-wally.toml
+wally.lock

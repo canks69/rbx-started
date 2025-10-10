@@ -1,0 +1,13 @@
+[package]
+name = "canks/started"
+version = "0.1.0"
+registry = "https://github.com/UpliftGames/wally-index"
+realm = "shared"
+
+[dependencies]
+Promise = "cody-nelson/promise@4.0.1"
+Networker = "leifstout/networker@0.3.0"
+
+[server-dependencies]
+ProfileService = "firebird702/profileservice@1.1.0"
+KohalAdmin = "kohls-admin = "kohltastrophe/kohls-admin@0.1.8"
